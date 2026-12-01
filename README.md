@@ -1,21 +1,19 @@
-# ADA
+# VAYTA
 
-**ADA** is a Windows app for working with Claude Code (and your own local AI models) across your PCs.
-This repository only holds the **installers**. Get the latest from **[Releases](https://github.com/Volatile111/ada-releases/releases/latest)**.
+**VAYTA (Versatile AI Tools & Assistant)** is a desktop workspace for running AI sessions across your accounts and PCs. It was previously called AIDA and ADA.
 
-## What it does
+[Download VAYTA for Windows or Linux](https://github.com/CorruptedVariant/vayta-releases/releases)
 
-- Claude Code sessions with approvals, diffs, a changes panel, git, schedules and usage tracking, across several Claude accounts.
-- Your other PCs: pair them and let a session work on them.
-- Local AI ("Local ADA"): chat with a model on your own graphics card, give it folders and web access, and let Claude hand it coding tasks. Free and private (uses [Ollama](https://ollama.com)).
-- A phone app (iPhone and Android) through Tailscale.
+## What you can do
 
-## Install
+- Work in up to three sessions side by side. Each pane has its own engine, conversation and approvals.
+- Use Claude, ChatGPT (Codex), Gemini, Amazon Quick, or local models.
+- Review file changes, manage permissions, pair remote PCs and move the project panel to a separate window.
 
-1. Download `ADA-Setup-<version>.exe` from the latest release and run it.
-2. Windows may say **"Windows protected your PC"** because the installer isn't code-signed yet: click **More info → Run anyway**.
-3. Follow **Getting started** on ADA's start screen: sign in to Claude, start a session, and optionally set up a local AI (Settings → Local AI).
+## Install or upgrade
 
-ADA checks this page for updates and installs them for you (Settings → Updates).
+Choose your platform on the Releases page. On Windows, download `AIDA-Setup-<version>.exe`. The installer keeps that filename so existing AIDA versions can find it. On Linux, choose the AppImage or the package for your distribution.
+
+Use **Settings > Updates** to check manually. Automatic installation and the update badge can each be enabled there. The optional **What's New** tour shows where familiar controls moved.
 
 *Created by CorruptedVariant.*
